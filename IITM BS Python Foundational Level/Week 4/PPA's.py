@@ -188,20 +188,23 @@ for i in range(dimension):
 # L is a list of real numbers that is already given to you. 
 # You have to sort this list in descending order and store the sorted list in a variable called sorted_L.
 
-L = input().split(',')
+numlist = input().split(',')
 
-flist = []
-for x in L:
-    flist.append(float(x))
-    
-sorted_L = [ ]
+for i in range(len(numlist):
+    if '.' in numlist[i]:
+        numlist[i] = float(numlist[i])
+    else:
+        numlist[i] = float(numlist[i])
+        numlist[i] = int(numlist[i])
 
-while flist != [ ]:
-    max_num = flist[0]
-    for elem in flist:
-        if elem > max_num:
-            max_num = elem
-    flist.remove(max_num)
-    sorted_L.append(max_num)
+# Now create a sorted list containing elements in an descending order
+sorted_list = [ ]
+while numlist != [ ]:
+    max_element = numlist[0]
+    for element in numlist:
+        if element > max_element:
+            max_element = element
+    numlist.remove(max_element)
+    sorted_list.append(max_element)
 
-print(sorted_L)
+print(sorted_list) 
