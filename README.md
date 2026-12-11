@@ -71,7 +71,7 @@ Each file includes:
 
 🎯 PURPOSE OF THIS REPOSITORY
 
-This project helps reinforce:
+This Repository helps reinforce:
 
 - Python fundamentals
 - Logical & algorithmic thinking
