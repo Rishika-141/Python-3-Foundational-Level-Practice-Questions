@@ -57,3 +57,29 @@ if originalnum == reversenum:
     print(f'The {originalnum} is Pallindrome')
 else:
     print(f'The {originalnum} is not Pallindrome')
+
+#5 - Accept integers using input() function to find max until the input is -1
+
+userinput = int(input("Enter the integer: "))
+maxint = userinput
+
+while(userinput != -1):
+  userinput = int(input())
+  if userinput >= maxint:
+    maxint = userinput 
+  else:
+    pass
+print(maxint)
+
+#6 - Find the sum of all the digits in a given number
+
+number = int(input("Enter the number: "))
+digit_sum = 0
+while(number > 0):
+  digit = number % 10
+  digit_sum += digit
+  number //= 10
+print(digit_sum)
+
+
+
